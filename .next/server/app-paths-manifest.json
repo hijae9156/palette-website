@@ -1,3 +1,9 @@
 {
-  "/admin/forgot-password/page": "app/admin/forgot-password/page.js"
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/forgot-password/page": "app/admin/forgot-password/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/signup/page": "app/admin/signup/page.js",
+  "/page": "app/page.js",
+  "/supabase-test/page": "app/supabase-test/page.js"
 }
