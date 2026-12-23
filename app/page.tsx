@@ -1,6 +1,17 @@
-import Header, { TEAM_PARTS } from './components/Header';
+import Header from './components/Header';
 import VideoGrid from './components/VideoGrid';
 import Footer from './components/Footer';
+
+const TEAM_PARTS = [
+  { label: '보컬', slug: 'vocal', color: 'var(--spot-pink)' },
+  { label: '화음가이드', slug: 'harmony', color: 'var(--spot-purple)' },
+  { label: '믹싱', slug: 'mixing', color: 'var(--spot-teal)' },
+  { label: '일러스트', slug: 'illust', color: 'var(--spot-amber)' },
+  { label: '영상', slug: 'video', color: 'var(--spot-video)' },
+  { label: '디자인', slug: 'design', color: 'var(--spot-lime)' },
+  { label: '개사', slug: 'lyrics', color: 'var(--spot-blue)' },
+  { label: '작곡·편곡', slug: 'compose', color: 'var(--spot-gold)' },
+];
 
 const MARQUEE_IDS_ROW_1 = [
   'dQw4w9WgXcQ',
